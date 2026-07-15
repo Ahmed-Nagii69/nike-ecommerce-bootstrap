@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nike Contact</title>
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <link rel="stylesheet" href="CSS/bootstrap.min.css">
+  <link rel="stylesheet" href="CSS/style.css">
+  <link rel="stylesheet" href="CSS/product details.css">
+</head>
+</head>
+
+<body>
+  <nav class="navbar shadow navbar-expand-lg custom-navbar p-3">
+    <div class="container ">
+      <a class="navbar-brand" href="#home">
+        <img src="Images/Logo.png" alt="Logo">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+        aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNavDropdown">
+        <ul class="navbar-nav">
+          <li class="nav-item me-4">
+            <a class="nav-link active" href="index.html">Home</a>
+          </li>
+
+          <li class="nav-item me-4">
+            <a class="nav-link" href="index.html">Features</a>
+          </li>
+
+          <li class="nav-item me-4">
+            <a class="nav-link" href="index.html">Offers</a>
+          </li>
+
+          <li class="nav-item me-4">
+            <a class="nav-link" href="shop.html">Shop</a>
+          </li>
+
+          <li class="nav-item me-4">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+
+          <a href="" class="nav-link">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </a>
+          <a href="product details.html" class="nav-link">
+            <i class="fa-solid fa-cart-shopping"></i>
+          </a>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section id="productDetails">
+    <header>
+      <h1>Product Details</h1>
+    </header>
+
+    <div class="container my-5 pt-5">
+      <div class=" row g-5 pt-5">
+
+        <div class="col-12 col-md-6">
+
+          <div class="product-img">
+            <img src="Images/s-p1.jpg" alt="" class="w-100">
+          </div>
+
+        </div>
+
+        <div class="col-12 col-md-6 d-flex align-items-center">
+
+          <div class="product-details p-3">
+            <h2>Faded SkyBlu Denim SP</h2>
+            <h3>$149.99</h3>
+            <p class="mb-1">category<span>:Household</span></p>
+            <p class="mb-1">Availibality<span>:In Stock</span> </p>
+            <p>
+              Lorem ipsum dolor sit amet consectetur, adipisicing elit. Numquam, laudantium
+              harum soluta dignissimos cum repellat blanditiis cupiditate totam explicabo amet
+              voluptate autem dolores sapiente vitae expedita, placeat repudiandae
+              pariatur soluta voluptatum, quas, debitis cum harum?
+            </p>
+            <label for="" class="form-label d-inline-block">Quantity: </label>
+            <input type="number" class="form-control w-25 p-1 d-inline-block">
+            <button class="checkout-btn d-block my-4">Checkout</button>
+          </div>
+
+
+        </div>
+      </div>
+
+
+      <ul class="nav nav-tabs my-5" id="myTab" role="tablist">
+        <li class="nav-item" role="presentation">
+          <button class="nav-link active" id="description-tab" data-bs-toggle="tab" data-bs-target="#description"
+            type="button" role="tab" aria-controls="description" aria-selected="true">Description</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="specification-tab" data-bs-toggle="tab" data-bs-target="#specification"
+            type="button" role="tab" aria-controls="specification" aria-selected="false">Specification</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="comments-tab" data-bs-toggle="tab" data-bs-target="#comments" type="button"
+            role="tab" aria-controls="comments" aria-selected="false">Comments</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="reviews-tab" data-bs-toggle="tab" data-bs-target="#reviews" type="button"
+            role="tab" aria-controls="reviews" aria-selected="false">Reviews</button>
+        </li>
+      </ul>
+
+      <div class="tab-content" id="myTabContent">
+
+        <div class="tab-pane fade show active" id="description" role="tabpanel" aria-labelledby="description-tab">
+
+          <div class="row align-items-center">
+            <div class="col-md-4 mb-5">
+              <img src="Images/Images16.jpg" alt="product" class="img-fluid w-75 rounded">
+            </div>
+
+            <div class="col-md-8">
+              <h5>Product Description</h5>
+              <p class="text-secondary">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor
+                incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                laboris nisi ut aliquip ex ea commodo consequat.</p>
+            </div>
+
+
+          </div>
+        </div>
+
+        <div class="tab-pane fade" id="specification" role="tabpanel" aria-labelledby="specification-tab">
+
+          <div class="row gy-5 mb-5 align-items-center">
+
+            <div class="col-md-4">
+              <img src="Images/Images17.jpg" alt="specs" class="img-fluid w-75 rounded">
+            </div>
+
+            <div class="col-md-8 ">
+              <ul class="list-group list-group-flush">
+                <li class="list-group-item d-flex justify-content-between"><span>Weight</span> <strong>1.2 kg</strong>
+                </li>
+                <li class="list-group-item d-flex justify-content-between"><span>Dimensions</span> <strong>20 x 15 x 5
+                    cm</strong></li>
+                <li class="list-group-item d-flex justify-content-between"><span>Material</span>
+                  <strong>Aluminum</strong>
+                </li>
+                <li class="list-group-item d-flex justify-content-between"><span>Battery</span> <strong>5000
+                    mAh</strong></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-pane fade" id="comments" role="tabpanel" aria-labelledby="comments-tab">
+          <div class="row g-4">
+            <div class="col-md-4">
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <img src="Images/Images34.jpg" alt="user" class="rounded-circle" width="60">
+                <div><strong>Jane Doe</strong><br><span class="text-secondary small">2 days ago</span></div>
+              </div>
+              <p class="text-secondary">Great product! Exceeded my expectations.</p>
+            </div>
+            <div class="col-md-4">
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <img src="Images/Images35.jpg" alt="user" class="rounded-circle" width="60">
+                <div><strong>Mike Smith</strong><br><span class="text-secondary small">5 days ago</span></div>
+              </div>
+              <p class="text-secondary">Fast shipping and good quality.</p>
+            </div>
+            <div class="col-md-4">
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <img src="Images/Images36.jpg" alt="user" class="rounded-circle" width="60">
+                <div><strong>Sarah Lee</strong><br><span class="text-secondary small">1 week ago</span></div>
+              </div>
+              <p class="text-secondary">Would recommend to friends.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-pane fade show active" id="reviews" role="tabpanel" aria-labelledby="reviews-tab">
+
+          <div class="row align-items-center mb-4">
+            <div class="col-auto">
+              <span class="display-4 fw-light">4.0</span>
+              <div class="text-secondary small">(03 Reviews)</div>
+            </div>
+            <div class="col">
+              <div class="rating-stars fs-5 text-warning">
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star"></i>
+              </div>
+              <div class="text-secondary small">Based on 3 Reviews</div>
+            </div>
+          </div>
+
+          <div class="row g-3 mb-3">
+            <div class="col-12">
+              <div class="row g-2 align-items-start">
+                <div class="col-md-1 col-2">
+                  <img src="Images/Images33.jpg" alt="avatar" class="img-fluid rounded-circle">
+                </div>
+                <div class="col-md-11 col-10">
+                  <div class="d-flex flex-wrap align-items-center gap-2">
+                    <strong>Blake Ruiz</strong>
+                    <span class="rating-stars text-warning small">
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                    </span>
+                  </div>
+                  <p class="text-secondary small mb-0">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
+                    eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
+                    exercitation ullamco laboris nisi ut aliquip ex ea commodo</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="row g-3 mb-3">
+            <div class="col-12">
+              <div class="row g-2 align-items-start">
+                <div class="col-md-1 col-2">
+                  <img src="Images/Images37.jpg" alt="avatar" class="img-fluid rounded-circle">
+                </div>
+                <div class="col-md-11 col-10">
+                  <div class="d-flex flex-wrap align-items-center gap-2">
+                    <strong>Blake Ruiz</strong>
+                    <span class="rating-stars text-warning small">
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                    </span>
+                  </div>
+                  <p class="text-secondary small mb-0">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
+                    eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
+                    exercitation ullamco laboris nisi ut aliquip ex ea commodo</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="row g-3 mb-4">
+            <div class="col-12">
+              <div class="row g-2 align-items-start">
+                <div class="col-md-1 col-2">
+                  <img src="Images/Images35.jpg" alt="avatar" class="img-fluid rounded-circle">
+                </div>
+                <div class="col-md-11 col-10">
+                  <div class="d-flex flex-wrap align-items-center gap-2">
+                    <strong>Blake Ruiz</strong>
+                    <span class="rating-stars text-warning small">
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                      <i class="bi bi-star-fill"></i>
+                    </span>
+                  </div>
+                  <p class="text-secondary small mb-0">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
+                    eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
+                    exercitation ullamco laboris nisi ut aliquip ex ea commodo</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="row mt-4 pt-3 border-top">
+            <div class="col-12">
+              <h5 class="fw-semibold mb-3">Add a Review</h5>
+              <form>
+                <div class="mb-3">
+                  <label class="form-label fw-medium">Your Rating</label>
+                  <div class="rating-stars fs-5 text-warning">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <span class="text-secondary ms-2 small fw-normal">★★★★★</span>
+                  </div>
+                </div>
+
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="fullName2" class="form-label fw-medium">Your Full name</label>
+                    <input type="text" class="form-control" id="fullName2" placeholder="e.g. Blake Ruiz">
+                  </div>
+                  <div class="col-md-6">
+                    <label for="emailAddress2" class="form-label fw-medium">Email Address</label>
+                    <input type="email" class="form-control" id="emailAddress2" placeholder="name@example.com">
+                  </div>
+                  <div class="col-md-6">
+                    <label for="phoneNumber2" class="form-label fw-medium">Phone Number</label>
+                    <input type="tel" class="form-control" id="phoneNumber2" placeholder="+1 234 567 890">
+                  </div>
+                  <div class="col-12">
+                    <label for="reviewText2" class="form-label fw-medium">Review</label>
+                    <textarea class="form-control" id="reviewText2" rows="3"
+                      placeholder="Write your review..."></textarea>
+                  </div>
+                  <div class="col-12">
+                    <button type="submit" class="btn btn-dark fw-semibold px-5 py-2">SUBMIT NOW</button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+
+
+    </div>
+
+  </section>
+
+  <footer class="bg-dark py-5">
+    <div class="container">
+      <div class="row g-4">
+
+        <div class="col-12 col-md-6 col-lg-3">
+          <h3>About Us</h3>
+          <p>
+            We are passionate about delivering high-quality footwear that combines
+            comfort, durability, and modern design. Our mission is to help every
+            customer find the perfect pair for work, sports, and everyday life.
+          </p>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3">
+          <h3>Newsletter</h3>
+          <input type="email" class="form-control" placeholder="Enter Email">
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3">
+          <h3>Instagram Feed</h3>
+
+          <div class="row g-2">
+            <div class="col-3"><img class="img-fluid" src="Images/Images38.jpg" alt=""></div>
+            <div class="col-3"><img class="img-fluid" src="Images/Images39.jpg" alt=""></div>
+            <div class="col-3"><img class="img-fluid" src="Images/Images41.jpg" alt=""></div>
+            <div class="col-3"><img class="img-fluid" src="Images/Images42.jpg" alt=""></div>
+            <div class="col-3"><img class="img-fluid" src="Images/Images43.jpg" alt=""></div>
+            <div class="col-3"><img class="img-fluid" src="Images/Images44.jpg" alt=""></div>
+            <div class="col-3"><img class="img-fluid" src="Images/Images45.jpg" alt=""></div>
+            <div class="col-3"><img class="img-fluid" src="Images/Images46.jpg" alt=""></div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3">
+          <h3>Follow Us</h3>
+          <p>Let us be social</p>
+
+          <div class="d-flex gap-3">
+            <i class="fa-brands fa-facebook-f"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-x-twitter"></i>
+            <i class="fa-brands fa-linkedin-in"></i>
+            <i class="fa-brands fa-youtube"></i>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </footer>
+  <script src="JS/bootstrap.bundle.min.js"></script>
+  <script src="JS/main.js"></script>
+</body>
+
+</html>
