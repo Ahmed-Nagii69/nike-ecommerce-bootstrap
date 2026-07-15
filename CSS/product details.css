@@ -1,0 +1,251 @@
+/* =========================================
+   Product Details Header
+========================================= */
+
+#productDetails header {
+  min-height: 400px;
+  background: url("../Images/Images01.jpg") center/cover no-repeat;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  padding: 100px 150px;
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  #productDetails header {
+    min-height: 300px;
+    padding: 0 20px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    background:
+      linear-gradient(rgba(255, 115, 0, 0.65), rgba(255, 165, 0, 0.65)),
+      url("../Images/Images01.jpg") center/cover no-repeat;
+  }
+}
+
+/* =========================================
+   Product Image
+========================================= */
+
+.product-img {
+  width: 100%;
+  max-width: 500px;
+  margin: auto;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+}
+
+.product-img img {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.product-img:hover img {
+  transform: scale(1.08);
+}
+
+/* =========================================
+   Product Details
+========================================= */
+
+.product-details h2 {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.product-details h3 {
+  color: var(--main-color);
+  font-size: 30px;
+  margin: 20px 0;
+  font-weight: 700;
+}
+
+.product-details p {
+  color: #555;
+  line-height: 1.8;
+}
+
+.product-details p span {
+  color: var(--main-color);
+  margin-left: 15px;
+  font-weight: 600;
+}
+
+.product-details p:last-of-type {
+  margin: 35px 0;
+  padding-top: 30px;
+  border-top: 1px dashed #ddd;
+}
+
+.product-details label {
+  color: #777;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.product-details input[type="number"] {
+  width: 100px !important;
+  text-align: center;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  transition: var(--main-transition);
+}
+
+.product-details input[type="number"]:focus {
+  border-color: var(--main-color);
+  box-shadow: none;
+}
+
+.checkout-btn {
+  margin-top: 30px;
+  background: linear-gradient(135deg, rgb(255, 115, 0), orange);
+  color: #fff;
+  border: none;
+  padding: 14px 45px;
+  border-radius: 50px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: var(--main-transition);
+}
+
+.checkout-btn:hover {
+  transform: scale(0.9);
+}
+
+/* =========================================
+   Bootstrap Tabs
+========================================= */
+
+.nav-tabs {
+  border-bottom: 1px solid #eee;
+}
+
+.nav-tabs .nav-link {
+  color: #666;
+  font-weight: 600;
+  border: none;
+  padding: 15px 25px;
+  transition: 0.3s;
+}
+
+.nav-tabs .nav-link:hover {
+  color: var(--main-color);
+}
+
+.nav-tabs .nav-link.active {
+  color: var(--main-color);
+  border-bottom: 3px solid var(--main-color);
+  background: transparent;
+}
+
+.tab-content {
+  padding: 40px 0;
+}
+
+.tab-pane img {
+  border-radius: 15px;
+  transition: 0.4s;
+}
+
+.tab-pane img:hover {
+  transform: scale(1.03);
+}
+
+.list-group-item {
+  padding: 16px 0;
+  border-color: #eee;
+}
+
+#comments .col-md-4 {
+  transition: 0.3s;
+}
+
+#comments .col-md-4:hover {
+  transform: translateY(-6px);
+}
+
+/* =========================================
+   Reviews
+========================================= */
+
+#reviews .row.g-3 {
+  padding: 20px;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+#reviews .row.g-3:hover {
+  background: #fafafa;
+}
+
+.rating-stars {
+  color: #ffc107;
+}
+
+#reviews textarea,
+#reviews input {
+  transition: 0.3s;
+}
+
+#reviews textarea:focus,
+#reviews input:focus {
+  border-color: var(--main-color);
+  box-shadow: 0 0 0 4px rgba(255, 115, 0, 0.15);
+}
+
+#reviews button {
+  background: var(--main-color);
+  border: none;
+  transition: 0.3s;
+}
+
+#reviews button:hover {
+  background: #111;
+}
+
+@media (max-width: 992px) {
+  .product-details {
+    margin-top: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .product-details {
+    padding: 25px;
+    text-align: center;
+  }
+
+  .product-details h2 {
+    font-size: 26px;
+  }
+
+  .product-details h3 {
+    font-size: 26px;
+  }
+
+  .product-details input[type="number"] {
+    width: 100% !important;
+    margin-top: 10px;
+  }
+
+  .checkout-btn {
+    width: 100%;
+  }
+
+  .nav-tabs {
+    justify-content: center;
+  }
+
+  .nav-tabs .nav-link {
+    padding: 12px 16px;
+    font-size: 14px;
+  }
+}
